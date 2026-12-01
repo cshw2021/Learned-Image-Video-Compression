@@ -95,8 +95,6 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 **ReGenVC: End-to-End Real-Time Generative Video Coding at Ultra-Low Bitrate.** [Paper](https://arxiv.org/pdf/2607.28144)
 
-**ChWDTA: Channel-wise Wavelet-Domain Transformer Attention and Entropy Modeling for Learned Image Compression.** [Paper](https://arxiv.org/pdf/2606.00111)
-
 **BitC-3DGS: High-Capacity 3D Gaussian Splatting Watermarking via Bit Compression.** [Paper](https://arxiv.org/pdf/2605.29583)
 
 **Channel-wise Vector Quantization.** [Paper](https://arxiv.org/pdf/2605.26089)
@@ -111,6 +109,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='other'></a>
 ## Other
+**ChWDTA: Channel-wise Wavelet-Domain Transformer Attention and Entropy Modeling for Learned Image Compression. TIP 2026.** [Paper](https://arxiv.org/pdf/2606.00111)
+
 **FEDS: Feature and Entropy-Based Distillation Strategy for efficient learned image compression. PR 2026.** [Paper](https://www.sciencedirect.com/science/article/pii/S0031320326017310)
 
 **Dual-Branch Learned Image Compression with Conditional Entropy Modeling and Deformable Convolution-based Attention. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/abstract/document/11733919)
@@ -135,8 +135,6 @@ and Human Vision. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.
 **How to Design and Train Your Implicit Neural Representation for Video Compression. WACV 2026.** [Paper](https://openaccess.thecvf.com/content/WACV2026/papers/Gwilliam_How_to_Design_and_Train_Your_Implicit_Neural_Representation_for_WACV_2026_paper.pdf)
 
 **Rethinking Latent Variable in Learned Image Compression. WACV 2026.** [Paper](https://openaccess.thecvf.com/content/WACV2026/papers/Yi_Rethinking_Latent_Variable_in_Learned_Image_Compression_WACV_2026_paper.pdf)
-
-**Dual-Branch Learned Image Compression with Conditional Entropy Modeling and Deformable Convolution-based Attention. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/abstract/document/11733919)
 
 **DiRIC: Diffusion Prior Refinement for Efficient Low-rate Image Compression. TPAMI 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11569849)
 
