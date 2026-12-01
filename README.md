@@ -111,6 +111,9 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='other'></a>
 ## Other
+**IGDA-ICMH: An Importance Guided Feature and Network Dual Adaptation Framework Toward Image Compression for Machine
+and Human Vision. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11626151)
+
 **Joint Activation and Weight Quantization for Learned Image Compression. VCIP 2026.** [Paper](https://arxiv.org/abs/2611.13707) 
 
 **Neural Image Compression with Internal-External Prior Fusion and Alignment. VCIP 2026.** [Paper](https://arxiv.org/pdf/2611.07644)
