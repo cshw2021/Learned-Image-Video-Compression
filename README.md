@@ -111,6 +111,10 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='other'></a>
 ## Other
+**FEDS: Feature and Entropy-Based Distillation Strategy for efficient learned image compression. PR 2026.** [Paper](https://www.sciencedirect.com/science/article/pii/S0031320326017310)
+
+**Dual-Branch Learned Image Compression with Conditional Entropy Modeling and Deformable Convolution-based Attention. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/abstract/document/11733919)
+
 **IGDA-ICMH: An Importance Guided Feature and Network Dual Adaptation Framework Toward Image Compression for Machine
 and Human Vision. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11626151)
 
