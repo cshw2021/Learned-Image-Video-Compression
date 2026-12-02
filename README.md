@@ -23,6 +23,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='arxiv'></a>
 ## Arxiv
+**NOVATE: Closed-Loop Rate--Distortion Optimization for Training-Free Video Token Compression.** [Paper](https://arxiv.org/abs/2612.01353)
+
 **PerLIC: Learned Lossless Compression with Small Integer CPU Decoders.** [Paper](https://arxiv.org/pdf/2611.37389)
 
 **FaceNet versus VGG Features in Wasserstein Distortion for Face Image Compression.**  [Paper](https://arxiv.org/abs/2611.32220)
