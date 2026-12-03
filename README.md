@@ -111,6 +111,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='other'></a>
 ## Other
+**Towards efficient learned image compression via multi-criteria one-shot channel pruning. NC 2027.** [Paper](https://www.sciencedirect.com/science/article/pii/S0925231226032182?ref=pdf_download&fr=RR-2&rr=a6411cf489f508e5)
+
 **Compression for Which Machine? On the Effects of Downstream Task-Models on Learned Compression. DCC 2027.** [Paper](https://arxiv.org/pdf/2612.02881)
 
 **ChWDTA: Channel-wise Wavelet-Domain Transformer Attention and Entropy Modeling for Learned Image Compression. TIP 2026.** [Paper](https://arxiv.org/pdf/2606.00111)
