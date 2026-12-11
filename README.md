@@ -1,4 +1,4 @@
-# Learned-Data-Compression
+<img width="669" height="1154" alt="image" src="https://github.com/user-attachments/assets/e451b00e-2104-4df4-9c5c-1f36735f9aea" /># Learned-Data-Compression
 
 We are seeking collaboration in image/video compression. If you are interested, please contact me so we can work together to advance image/video compression.  
 
@@ -23,6 +23,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='arxiv'></a>
 ## Arxiv
+**Efficient Generative Video Compression with Causal Latent Modeling.** [Paper](https://arxiv.org/abs/2612.05520)
+
 **NOVATE: Closed-Loop Rate--Distortion Optimization for Training-Free Video Token Compression.** [Paper](https://arxiv.org/abs/2612.01353)
 
 **PerLIC: Learned Lossless Compression with Small Integer CPU Decoders.** [Paper](https://arxiv.org/pdf/2611.37389)
