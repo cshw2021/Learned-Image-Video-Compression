@@ -1,4 +1,4 @@
-<img width="669" height="1154" alt="image" src="https://github.com/user-attachments/assets/e451b00e-2104-4df4-9c5c-1f36735f9aea" /># Learned-Data-Compression
+# Learned-Data-Compression
 
 We are seeking collaboration in image/video compression. If you are interested, please contact me so we can work together to advance image/video compression.  
 
