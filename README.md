@@ -23,6 +23,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='arxiv'></a>
 ## Arxiv
+**Towards Fine-Grained Scalable Video Compression.** [Paper](https://arxiv.org/pdf/2612.14173)
+
 **Efficient Generative Video Compression with Causal Latent Modeling.** [Paper](https://arxiv.org/abs/2612.05520)
 
 **NOVATE: Closed-Loop Rate--Distortion Optimization for Training-Free Video Token Compression.** [Paper](https://arxiv.org/abs/2612.01353)
