@@ -11,6 +11,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 - **2025-11-04:** Our paper [ICISP](https://github.com/cshw2021/ICISP) has been accepted by **Neural Networks**. Our previous work [VQIR](https://github.com/cshw2021/EIR), [DiffEIC](https://github.com/cshw2021/DiffEIC) and [RDEIC](https://github.com/cshw2021/RDEIC) have been accepted by **IEEE TCSVT**.
 
 ## Overview
+[ICLR 2027](#ICLR2027),
+
 [AAAI 2026](#AAAI2026), [ICLR 2026](#ICLR2026), [CVPR 2026](#CVPR2026), [ICML 2026](#ICML2026), [ACMMM 2026](#ACMMM2026), [ECCV 2026](#ECCV2026), [NeurIPS 2026](#NeurIPS2026)
 
 [AAAI 2025](#AAAI2025), [ICLR 2025](#ICLR2025), [CVPR 2025](#CVPR2025), [ICML 2025](#ICML2025), [ACMMM 2025](#ACMMM2025), [ICCV 2025](#ICCV2025), [NeurIPS 2025](#NeurIPS2025), [IJCAI 2025](#IJCAI2025)
@@ -247,6 +249,10 @@ and Human Vision. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.
 **Learned Image Compression With Gaussian-Laplacian-Logistic Mixture Model and Concatenated Residual Modules. IEEE TIP 2023.** [Paper](https://ieeexplore.ieee.org/abstract/document/10091784)
 
 **Learning Cross-Scale Weighted Prediction for Efficient Neural Video Compression. IEEE TIP 2023.** [Paper](https://ieeexplore.ieee.org/abstract/document/10159648)
+
+<a name='ICLR2027'></a>
+## ICLR 2027
+**Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression.** [Paper](https://arxiv.org/pdf/2612.30169)
 
 <a name='NeurIPS2026'></a>
 ## NeurIPS 2026
