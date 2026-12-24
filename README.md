@@ -121,7 +121,9 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='other'></a>
 ## Other
-**Learned Video Compression with Temporal Buffer Recompression.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11831348)
+**Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction. DCC 2027.** [Paper](https://arxiv.org/abs/2612.32005)
+
+**Learned Video Compression with Temporal Buffer Recompression. APCCAS 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11831348)
 
 **Towards efficient learned image compression via multi-criteria one-shot channel pruning. NC 2027.** [Paper](https://www.sciencedirect.com/science/article/pii/S0925231226032182?ref=pdf_download&fr=RR-2&rr=a6411cf489f508e5)
 
@@ -258,6 +260,8 @@ and Human Vision. TCSVT 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.
 
 <a name='ICLR2027'></a>
 ## ICLR 2027
+**Conditional Residual Decomposition for Distributed Image Compression.** [Paper](https://arxiv.org/abs/2612.32081)
+
 **Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression.** [Paper](https://arxiv.org/pdf/2612.30169)
 
 <a name='NeurIPS2026'></a>
