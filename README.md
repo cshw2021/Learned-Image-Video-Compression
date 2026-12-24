@@ -25,6 +25,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='arxiv'></a>
 ## Arxiv
+**G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression.** [Paper](https://arxiv.org/pdf/2612.36247)
+
 **PACE: Probabilistic Atom Coding and Entropy-Aware Selection for Zero-Shot Codebook-Based Video Compression.** [Paper](https://arxiv.org/abs/2612.37478)
 
 **Towards Fine-Grained Scalable Video Compression.** [Paper](https://arxiv.org/pdf/2612.14173)
