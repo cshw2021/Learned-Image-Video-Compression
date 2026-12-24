@@ -25,6 +25,8 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='arxiv'></a>
 ## Arxiv
+**PACE: Probabilistic Atom Coding and Entropy-Aware Selection for Zero-Shot Codebook-Based Video Compression.** [Paper](https://arxiv.org/abs/2612.37478)
+
 **Towards Fine-Grained Scalable Video Compression.** [Paper](https://arxiv.org/pdf/2612.14173)
 
 **Efficient Generative Video Compression with Causal Latent Modeling.** [Paper](https://arxiv.org/abs/2612.05520)
