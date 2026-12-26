@@ -121,6 +121,10 @@ Here is my e-mail: cshaowei2021@gmail.com.
 
 <a name='other'></a>
 ## Other
+**Re-Vise: Rescaled Variance and Controlled Shaping for Generative Image Compression. WACVW 2027.** [Paper](https://openaccess.thecvf.com/content/WACV2027W/WVAQ/papers/Chen_Re-Vise_Rescaled_Variance_and_Controlled_Shaping_for_Generative_Image_Compression_WACVW_2027_paper.pdf)
+
+**Controllable Compression for Distortion-Perception trade-off with Vector Quantization for Extreme-Low Bitrates. WACV 2027.** [Paper](https://openaccess.thecvf.com/content/WACV2027/papers/Kim_Controllable_Compression_for_Distortion-Perception_trade-off_with_Vector_Quantization_for_Extreme-Low_WACV_2027_paper.pdf)
+
 **Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction. DCC 2027.** [Paper](https://arxiv.org/abs/2612.32005)
 
 **Learned Video Compression with Temporal Buffer Recompression. APCCAS 2026.** [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11831348)
